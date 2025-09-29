@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur HTML & CSS Flex</title>
+    <style>
+    body {font-family: sans-serif; margin: 20px;}
+    .container {display: flex; flex-direction: column; /*Susun item secara vertikal secara default*/}
+    .header {border: rgb(116, 65, 126) 2px solid; border-radius: 10px; background-color: #e8baec; padding: 20px; text-align: center; margin-bottom: 10px;}
+    .main-content {display: flex; gap: 10px; /* Jarak anatar item flex */ margin-bottom: 10px;}
+    .navigation {display: flex; background-color: #d1c4ee; padding: 15px; width: 200px;}
+    .articles {display: flex; flex-direction: column; /* Susun artikel secara vertikal*/ gap: 10px; flex-grow: 1; /* Membuat area artikel mengisi ruang yang tersedia */ background-color: #71488d;}
+    .article {background-color: #ecbae6; padding: 15px;}
+    .footer {background-color: #ecbae6; border-radius: 10px; padding: 20px; text-align: center; margin-bottom: 10px;}
+    .navigation ul {list-style: none; padding: 0; margin: 0;}
+    .navigation li {margin-bottom: 5px;}
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">Struktur HTML & CSS Flex</header>
+      <div class="main-content">
+        <nav class="navigation">
+            <h2>link 1</h2>
+        </nav>
+        <nav class="navigation">
+            <h2>link 2</h2>
+        </nav>
+        <nav class="navigation">
+            <h2>link 3</h2>
+        </nav>
+        <div class="articles">
+          <article class="article">
+            <h3>Article 1</h3>
+            <p>Konten artikel pertama...</p>
+          </article>
+          <article class="article">
+            <h3>Article 2</h3>
+            <p>Konten artikel kedua...</p>
+          </article>
+          <article class="article">
+            <h3>Article 3</h3>
+            <p>Konten artikel ketiga...</p>
+          </article>
+        </div>
+      </div>
+      <footer class="footer">Footer</footer>
+    </div>
+  </body>
+</html>

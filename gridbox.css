@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(180, 219, 255);
+}
+
+h1 {
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.article-layout {
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "sidebar article"
+    "footer footer";
+    grid-template-columns: 2fr 2fr;
+    gap: 4px;
+    background-color: beige;
+}
+
+header {
+    grid-area: header;
+    background-color: lightsteelblue;
+    text-align: center;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: rgb(142, 188, 231);
+    text-align: center;
+}
+
+.article {
+    grid-area: article;
+    background-color: rgb(148, 217, 240);
+    text-align: center;
+}
+
+footer {
+    grid-area: footer;
+    background-color: lightblue;
+    text-align: center;
+    border-radius: 30px;
+}
